@@ -1,0 +1,16 @@
+# Gradle generated files
+.gradle/
+**/build/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
