@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: iam-service
+
+server:
+  port: 9090

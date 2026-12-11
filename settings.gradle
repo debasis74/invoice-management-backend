@@ -1,1 +1,4 @@
 rootProject.name = 'invoice-management-backend'
+
+include 'services:iam-service'
+include 'services:ar-service'
